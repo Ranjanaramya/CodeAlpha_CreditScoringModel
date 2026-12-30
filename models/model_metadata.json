@@ -1,0 +1,105 @@
+{
+  "best_model_name": "Logistic Regression",
+  "trained_at_utc": "2026-12-30T08:11:39.725889+00:00",
+  "dataset_rows": 5000,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "creditworthy_rate": 0.6146,
+  "default_threshold": 0.5,
+  "optimal_f1_threshold": 0.32,
+  "best_model_test_metrics_at_optimal_threshold": {
+    "accuracy": 0.826,
+    "precision": 0.821,
+    "recall": 0.9171,
+    "f1_score": 0.8664,
+    "roc_auc": 0.8863,
+    "pr_auc": 0.9161,
+    "confusion_matrix": [
+      [
+        262,
+        123
+      ],
+      [
+        51,
+        564
+      ]
+    ]
+  },
+  "top_features": [
+    {
+      "feature": "debt_to_income_ratio",
+      "importance": 0.6737720146910767,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "financial_stress_index",
+      "importance": 0.5839698826670561,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "num_late_payments_2yr",
+      "importance": 0.4971248240994641,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "has_prior_default",
+      "importance": 0.4197791359712294,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "loan_purpose_Business",
+      "importance": 0.35294670161169917,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "credit_history_years",
+      "importance": 0.29452657303737045,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "loan_purpose_Home Improvement",
+      "importance": 0.2915276969568848,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "interest_rate",
+      "importance": 0.26999663845679095,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "loan_purpose_Medical",
+      "importance": 0.249637380649267,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "loan_to_income_ratio",
+      "importance": 0.2328310260213274,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "home_ownership_OWN",
+      "importance": 0.2158988542624132,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "num_credit_inquiries_6m",
+      "importance": 0.2095662542550926,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "home_ownership_MORTGAGE",
+      "importance": 0.19345155566937544,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "home_ownership_OTHER",
+      "importance": 0.18935746511612678,
+      "metric": "|Standardized Coefficient|"
+    },
+    {
+      "feature": "home_ownership_RENT",
+      "importance": 0.18143654492929875,
+      "metric": "|Standardized Coefficient|"
+    }
+  ]
+}
