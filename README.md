@@ -139,19 +139,6 @@ jupyter notebook notebooks/Credit_Scoring_Model.ipynb
 python -m pytest -v
 ```
 
----
-
-## 🎥 LinkedIn Video Walkthrough Suggestions
-
-When recording your CodeAlpha LinkedIn explanation video, a concise 2–3 minute flow works great:
-1. **Problem Statement (20s):** Predicting creditworthiness using past financial history.
-2. **Feature Engineering (30s):** Show `src/features.py` and highlight how engineered features (`debt_to_income_ratio` and `financial_stress_index`) became the #1 and #2 strongest predictors.
-3. **Model Comparison (40s):** Walk through `03_model_comparison.png`, `04_roc_pr_curves.png`, and `05_confusion_matrices.png` comparing Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting.
-4. **Live Demo (45s):** Open `streamlit run app/streamlit_app.py`, toggle between **Strong Applicant** (Score ~822, Approved) and **High-Risk Applicant** (Score ~386, High Risk), and showcase the Batch CSV scoring tab.
-5. **Wrap-Up (15s):** Share your GitHub repo link and tag `@CodeAlpha`.
-
----
-
 ## 📜 License & Acknowledgment
 
 Developed as part of the **CodeAlpha Machine Learning Internship** program.
